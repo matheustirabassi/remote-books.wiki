@@ -13,6 +13,9 @@ Existem dois tipos de branchs nesse projeto, as de:
 
 ## Release
 ### backend-server
+ainda sendo documentado...
+
 ### frontend-web
+ainda sendo documentado...
 
 ## Pull Request
