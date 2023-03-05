@@ -8,8 +8,8 @@ Para que um commit seja aprovado é necessário:
 ## Branchs
 Existem dois tipos de branchs nesse projeto, as de:
 
-- `feature`: que adicionam ou refatoram alguma funcionalidade
-- `fix`: que corrigem bugs.
+- **feature**: que adicionam ou refatoram alguma funcionalidade
+- **fix**: que corrigem bugs.
 
 ## Release
 ### backend-server
