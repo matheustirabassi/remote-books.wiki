@@ -7,6 +7,7 @@ Para que um commit seja aprovado é necessário:
 
 ### Configuração de assinatura do commit
 Para que um commit seja assinado, é necessário, ao commitar, usar o parâmetro --signoff.
+
 Mas para que o github aceite a modificação, precisamos gerar uma chave GPG.
 
 Para que seja criada a chave, deve ser executado o comando `gpg --gen-key`.
