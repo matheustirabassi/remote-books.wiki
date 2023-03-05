@@ -27,6 +27,7 @@ Adicionar a chave GPG ao github começando com `-----BEGIN PGP PUBLIC KEY BLOCK-
 
 > -----BEGIN PGP PUBLIC KEY BLOCK-----
  mQINBGQEr0YBEADL0pao/wcFX+8av8CkvSbj+hNuiVoKuiMWll3tcaOF2wIsF8FPCvY6sA66IYj3bqV5Os+xub3MM4gsNwbjPXm8bpYnHbVulEkHFVqh1vAmXxdkNJesabuZQ0sANjQbMMNY/nsxwKXUbiCaIp
+
 -----END PGP PUBLIC KEY BLOCK-----
 
 
