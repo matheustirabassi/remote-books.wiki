@@ -25,10 +25,10 @@ Adicionar a chave GPG ao github começando com `-----BEGIN PGP PUBLIC KEY BLOCK-
 
 #### Exemplo
 
-> -----BEGIN PGP PUBLIC KEY BLOCK-----
+`-----BEGIN PGP PUBLIC KEY BLOCK-----
  mQINBGQEr0YBEADL0pao/wcFX+8av8CkvSbj+hNuiVoKuiMWll3tcaOF2wIsF8FPCvY6sA66IYj3bqV5Os+xub3MM4gsNwbjPXm8bpYnHbVulEkHFVqh1vAmXxdkNJesabuZQ0sANjQbMMNY/nsxwKXUbiCaIp
 
------END PGP PUBLIC KEY BLOCK-----
+-----END PGP PUBLIC KEY BLOCK-----`
 
 
 Para mais informações, ver a [documentação do github](https://docs.github.com/pt/authentication/managing-commit-signature-verification/about-commit-signature-verification)
