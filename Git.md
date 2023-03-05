@@ -21,7 +21,13 @@ Verificar a chave longa com o comando:
 
 `$ gpg --armor --export 3AA5C34371567BD2`
 
-Adicionar a chave GPG ao github começando com `-----BEGIN PGP PUBLIC KEY BLOCK-----` e terminando com `-----END PGP PUBLIC KEY BLOCK-----`.
+Adicionar a chave GPG ao github começando com 
+
+`-----BEGIN PGP PUBLIC KEY BLOCK-----` 
+
+e terminando com 
+
+`-----END PGP PUBLIC KEY BLOCK-----`.
 
 #### Exemplo
 
