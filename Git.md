@@ -16,6 +16,13 @@ Para que seja criada a chave, deve ser executado o comando `gpg --gen-key`.
 
 E depois, adicionar a chave ao github com o comando `git config --global user.signingkey keyID`
 
+IMPORTE
+Verificar a chave longa com o comando:
+
+`$ gpg --armor --export 3AA5C34371567BD2`
+
+Adicionar a chave GPG ao github começando com -----BEGIN PGP PUBLIC KEY BLOCK----- e terminando com -----END PGP PUBLIC KEY BLOCK-----.
+
 Para mais informações, ver a [documentação do github](https://docs.github.com/pt/authentication/managing-commit-signature-verification/about-commit-signature-verification)
 
 ## Branchs
