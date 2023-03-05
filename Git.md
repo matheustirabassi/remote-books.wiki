@@ -8,26 +8,20 @@ Para que um commit seja aprovado é necessário:
 ### Configuração de assinatura do commit
 Para que um commit seja assinado, é necessário, ao commitar, usar o parâmetro `--signoff`.
 
-Mas para que o github aceite a modificação, precisamos gerar uma chave GPG.
-Para que seja criada a chave, deve ser executado o comando `gpg --gen-key`.
+Mas para que o github aceite a modificação, precisamos gerar uma chave GPG e adicioná-la as chaves existentes na configuração da conta.
+
+Assim, deve ser executado o comando `gpg --gen-key` e seguir as instruções.
 
 ![Imagem do comando](https://user-images.githubusercontent.com/64479165/222967828-257f875e-2bf4-478f-8c49-e3ece0557136.png)
 
-E depois, adicionar a chave ao github com o comando `git config --global user.signingkey keyID`
+Depois, adicionar o identificador da chave (`signingkey`) do usuário, com o comando `git config --global user.signingkey keyID`.
 
-#### Importe
+Assim, após a adição da chave nas configurações do git, precisamos adicioná-la ao github também. Para isso, precisamos usar a chave pública.
+Para visualizar essa chave usamos o comando:
 
-Verificar a chave longa com o comando:
+- `$ gpg --armor --export {nome da chave}`
 
-`$ gpg --armor --export 3AA5C34371567BD2`
-
-Adicionar a chave GPG ao github começando com 
-
-`-----BEGIN PGP PUBLIC KEY BLOCK-----` 
-
-e terminando com 
-
-`-----END PGP PUBLIC KEY BLOCK-----`.
+depois da visualização, precisamos formatá-la no formato do github. Devemos adicionar a chave entre o bloco **BEGIN PGP PUBLIC KEY BLOCK** e **END PGP PUBLIC KEY BLOCK**
 
 #### Exemplo
 
