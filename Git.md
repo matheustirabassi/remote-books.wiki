@@ -14,7 +14,6 @@ Assim, deve ser executado o comando `gpg --gen-key` e seguir as instruções.
 
 ![image](https://user-images.githubusercontent.com/64479165/222970171-831e8c53-2e99-4776-adb5-5440d82a3c46.png)
 
-
 Depois, adicionar o identificador da chave (`signingkey`) do usuário, com o comando `git config --global user.signingkey keyID`.
 
 Assim, após a adição da chave nas configurações do git, precisamos adicioná-la ao github também. Para isso, precisamos usar a chave pública.
