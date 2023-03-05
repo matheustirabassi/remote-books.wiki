@@ -16,6 +16,7 @@ Para que seja criada a chave, deve ser executado o comando `gpg --gen-key`.
 
 E depois, adicionar a chave ao github com o comando `git config --global user.signingkey keyID`
 
+Para mais informações, ver https://docs.github.com/pt/authentication/managing-commit-signature-verification/about-commit-signature-verification
 
 ## Branchs
 Existem dois tipos de branchs nesse projeto, as de:
