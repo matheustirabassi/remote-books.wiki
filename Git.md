@@ -12,7 +12,8 @@ Mas para que o github aceite a modificação, precisamos gerar uma chave GPG e a
 
 Assim, deve ser executado o comando `gpg --gen-key` e seguir as instruções.
 
-![Imagem do comando](https://user-images.githubusercontent.com/64479165/222967828-257f875e-2bf4-478f-8c49-e3ece0557136.png)
+![image](https://user-images.githubusercontent.com/64479165/222970171-831e8c53-2e99-4776-adb5-5440d82a3c46.png)
+
 
 Depois, adicionar o identificador da chave (`signingkey`) do usuário, com o comando `git config --global user.signingkey keyID`.
 
