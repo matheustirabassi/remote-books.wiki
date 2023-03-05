@@ -15,7 +15,7 @@ Para que seja criada a chave, deve ser executado o comando `gpg --gen-key`.
 
 E depois, adicionar a chave ao github com o comando `git config --global user.signingkey keyID`
 
-#### IMPORTE
+#### Importe
 
 Verificar a chave longa com o comando:
 
